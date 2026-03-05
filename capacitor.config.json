@@ -1,0 +1,6 @@
+﻿{
+  "appId": "com.example.audiobook",
+  "appName": "Meu Projeto",
+  "webDir": "frontend",
+  "bundledWebRuntime": false
+}
